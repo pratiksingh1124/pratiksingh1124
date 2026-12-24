@@ -23,4 +23,4 @@ I'm in my first year of BTech CSE. I know some Python and basic C, and I'm learn
 
 ## 📫 Connect
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white) https://www.linkedin.com/in/pratik-singh-92911342b/
