@@ -2,7 +2,7 @@
 
 I'm in my first year of BTech CSE. I know some Python and basic C, and I'm learning the rest by building stuff and getting stuck on it.
 
-- Right now I'm solving problems on NeetCode. Some click quickly, some don't, but I keep pushing them here.
+- Right now I'm solving problems on NeetCode. Some click quickly, some don't, but [I keep pushing them here](https://github.com/pratiksingh1124/neetcode-submissions).
 - I'm also building projects in Python and exploring game development with Unity (mostly vibecoding)
 
 ## 🚀 Projects
@@ -23,4 +23,4 @@ I'm in my first year of BTech CSE. I know some Python and basic C, and I'm learn
 
 ## 📫 Connect
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white) https://www.linkedin.com/in/pratik-singh-92911342b/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-singh-92911342b/)
